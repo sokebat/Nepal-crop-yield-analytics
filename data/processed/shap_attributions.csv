@@ -1,0 +1,17 @@
+crop,model,feature,feature_label,mean_abs_shap,mean_signed_shap,rank
+maize,RandomForest,rain_mm_z,Rainfall Anomaly (rain_z),48.545144894604505,3.0145421573908777,1
+maize,RandomForest,tmean_c_z,Mean Temperature Anomaly (tmean_z),10.722966503951335,5.187676397130291,2
+maize,RandomForest,heat_days_z,Extreme Heat Stress (heat_days_z),6.8639250784483865,-1.0486985647859401,3
+maize,RandomForest,dry_days_z,Dry-Day Duration (dry_days_z),6.243506293627298,0.2592005223571463,4
+maize,XGBoost,rain_mm_z,Rainfall Anomaly (rain_z),47.40160369873047,8.974637985229492,1
+maize,XGBoost,tmean_c_z,Mean Temperature Anomaly (tmean_z),7.044299602508545,1.793289303779602,2
+maize,XGBoost,heat_days_z,Extreme Heat Stress (heat_days_z),5.261557102203369,-1.0460032224655151,3
+maize,XGBoost,dry_days_z,Dry-Day Duration (dry_days_z),3.9499778747558594,-0.7375156283378601,4
+wheat,RandomForest,tmean_c_z,Mean Temperature Anomaly (tmean_z),39.32454569787535,0.7301904840113842,1
+wheat,RandomForest,heat_days_z,Extreme Heat Stress (heat_days_z),14.501604979295834,0.857873770683398,2
+wheat,RandomForest,rain_mm_z,Rainfall Anomaly (rain_z),10.566449572260245,-1.0360522404334032,3
+wheat,RandomForest,dry_days_z,Dry-Day Duration (dry_days_z),9.084508597846213,0.345001181887357,4
+wheat,XGBoost,tmean_c_z,Mean Temperature Anomaly (tmean_z),45.97822189331055,-1.4519304037094116,1
+wheat,XGBoost,dry_days_z,Dry-Day Duration (dry_days_z),11.237112998962402,3.367901086807251,2
+wheat,XGBoost,rain_mm_z,Rainfall Anomaly (rain_z),8.456006050109863,-0.2852896749973297,3
+wheat,XGBoost,heat_days_z,Extreme Heat Stress (heat_days_z),6.768625736236572,3.6218996047973633,4

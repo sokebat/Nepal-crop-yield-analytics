@@ -1,0 +1,635 @@
+{
+  "daily": {
+    "n_rows": 1209285,
+    "n_districts": 77,
+    "date_min": "1981-01-01",
+    "date_max": "2023-12-31",
+    "null_tmax": 0,
+    "null_tmin": 0,
+    "null_precip": 0,
+    "duplicate_district_dates": 0,
+    "districts_with_mixed_attributes": 0
+  },
+  "n_districts": 77,
+  "boundary_features": 77,
+  "district_season_rows": 6622,
+  "complete_district_seasons": {
+    "maize": 3311,
+    "wheat": 3234
+  },
+  "wheat_1981_complete_districts": 0,
+  "national_coverage": {
+    "maize": {
+      "years": 43,
+      "year_min": 1981,
+      "year_max": 2023,
+      "min_districts": 77,
+      "max_districts": 77,
+      "years_with_all_districts": 43
+    },
+    "wheat": {
+      "years": 42,
+      "year_min": 1982,
+      "year_max": 2023,
+      "min_districts": 77,
+      "max_districts": 77,
+      "years_with_all_districts": 42
+    }
+  },
+  "agrozone_baseline": [
+    {
+      "agro_zone": "Hill",
+      "crop": "maize",
+      "variable": "dry_days",
+      "n_years": 30,
+      "baseline_mean": 37.258,
+      "baseline_std": 13.222
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "maize",
+      "variable": "dry_days",
+      "n_years": 30,
+      "baseline_mean": 44.503,
+      "baseline_std": 15.355
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "maize",
+      "variable": "dry_days",
+      "n_years": 30,
+      "baseline_mean": 34.194,
+      "baseline_std": 10.166
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "maize",
+      "variable": "heat_days",
+      "n_years": 30,
+      "baseline_mean": 2.132,
+      "baseline_std": 1.884
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "maize",
+      "variable": "heat_days",
+      "n_years": 30,
+      "baseline_mean": 0.0,
+      "baseline_std": 0.0
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "maize",
+      "variable": "heat_days",
+      "n_years": 30,
+      "baseline_mean": 33.175,
+      "baseline_std": 15.071
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "maize",
+      "variable": "heavy_rain_days",
+      "n_years": 30,
+      "baseline_mean": 1.005,
+      "baseline_std": 0.841
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "maize",
+      "variable": "heavy_rain_days",
+      "n_years": 30,
+      "baseline_mean": 0.259,
+      "baseline_std": 0.343
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "maize",
+      "variable": "heavy_rain_days",
+      "n_years": 30,
+      "baseline_mean": 1.519,
+      "baseline_std": 1.214
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "maize",
+      "variable": "rain_mm",
+      "n_years": 30,
+      "baseline_mean": 781.607,
+      "baseline_std": 303.17
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "maize",
+      "variable": "rain_mm",
+      "n_years": 30,
+      "baseline_mean": 538.924,
+      "baseline_std": 223.024
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "maize",
+      "variable": "rain_mm",
+      "n_years": 30,
+      "baseline_mean": 899.357,
+      "baseline_std": 285.808
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "maize",
+      "variable": "tmax_c",
+      "n_years": 30,
+      "baseline_mean": 25.771,
+      "baseline_std": 0.963
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "maize",
+      "variable": "tmax_c",
+      "n_years": 30,
+      "baseline_mean": 18.098,
+      "baseline_std": 0.793
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "maize",
+      "variable": "tmax_c",
+      "n_years": 30,
+      "baseline_mean": 33.227,
+      "baseline_std": 1.205
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "maize",
+      "variable": "tmean_c",
+      "n_years": 30,
+      "baseline_mean": 22.033,
+      "baseline_std": 0.554
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "maize",
+      "variable": "tmean_c",
+      "n_years": 30,
+      "baseline_mean": 13.569,
+      "baseline_std": 0.413
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "maize",
+      "variable": "tmean_c",
+      "n_years": 30,
+      "baseline_mean": 29.288,
+      "baseline_std": 0.767
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "wheat",
+      "variable": "dry_days",
+      "n_years": 30,
+      "baseline_mean": 141.75,
+      "baseline_std": 5.748
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "wheat",
+      "variable": "dry_days",
+      "n_years": 30,
+      "baseline_mean": 140.513,
+      "baseline_std": 6.596
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "wheat",
+      "variable": "dry_days",
+      "n_years": 30,
+      "baseline_mean": 142.029,
+      "baseline_std": 5.212
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "wheat",
+      "variable": "heat_days",
+      "n_years": 30,
+      "baseline_mean": 2.279,
+      "baseline_std": 1.889
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "wheat",
+      "variable": "heat_days",
+      "n_years": 30,
+      "baseline_mean": 0.0,
+      "baseline_std": 0.0
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "wheat",
+      "variable": "heat_days",
+      "n_years": 30,
+      "baseline_mean": 34.498,
+      "baseline_std": 10.386
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "wheat",
+      "variable": "heavy_rain_days",
+      "n_years": 30,
+      "baseline_mean": 0.505,
+      "baseline_std": 0.659
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "wheat",
+      "variable": "heavy_rain_days",
+      "n_years": 30,
+      "baseline_mean": 0.541,
+      "baseline_std": 0.761
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "wheat",
+      "variable": "heavy_rain_days",
+      "n_years": 30,
+      "baseline_mean": 0.413,
+      "baseline_std": 0.555
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "wheat",
+      "variable": "rain_mm",
+      "n_years": 30,
+      "baseline_mean": 62.172,
+      "baseline_std": 53.02
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "wheat",
+      "variable": "rain_mm",
+      "n_years": 30,
+      "baseline_mean": 69.01,
+      "baseline_std": 62.548
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "wheat",
+      "variable": "rain_mm",
+      "n_years": 30,
+      "baseline_mean": 56.639,
+      "baseline_std": 46.7
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "wheat",
+      "variable": "tmax_c",
+      "n_years": 30,
+      "baseline_mean": 18.826,
+      "baseline_std": 0.922
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "wheat",
+      "variable": "tmax_c",
+      "n_years": 30,
+      "baseline_mean": 8.118,
+      "baseline_std": 0.988
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "wheat",
+      "variable": "tmax_c",
+      "n_years": 30,
+      "baseline_mean": 26.924,
+      "baseline_std": 1.064
+    },
+    {
+      "agro_zone": "Hill",
+      "crop": "wheat",
+      "variable": "tmean_c",
+      "n_years": 30,
+      "baseline_mean": 13.031,
+      "baseline_std": 0.671
+    },
+    {
+      "agro_zone": "Mountain",
+      "crop": "wheat",
+      "variable": "tmean_c",
+      "n_years": 30,
+      "baseline_mean": 1.904,
+      "baseline_std": 0.887
+    },
+    {
+      "agro_zone": "Terai",
+      "crop": "wheat",
+      "variable": "tmean_c",
+      "n_years": 30,
+      "baseline_mean": 20.205,
+      "baseline_std": 0.77
+    }
+  ],
+  "outputs": {
+    "daily_parquet": "data/processed/climate_daily.parquet",
+    "districts_csv": "data/processed/districts.csv",
+    "districts": "data/processed/districts.parquet",
+    "district_season_csv": "data/processed/district_season.csv",
+    "district_season": "data/processed/district_season.parquet",
+    "national_season_csv": "data/processed/national_season.csv",
+    "national_season": "data/processed/national_season.parquet",
+    "agrozone_season_csv": "data/processed/agrozone_season.csv",
+    "agrozone_season": "data/processed/agrozone_season.parquet",
+    "climatology_baseline_csv": "data/processed/climatology_baseline.csv",
+    "climatology_baseline": "data/processed/climatology_baseline.parquet",
+    "crop_yields_csv": "data/processed/crop_yields.csv",
+    "crop_yields": "data/processed/crop_yields.parquet",
+    "agrozone_climate_trends_csv": "data/processed/agrozone_climate_trends.csv",
+    "agrozone_climate_trends": "data/processed/agrozone_climate_trends.parquet",
+    "district_vulnerability_csv": "data/processed/district_vulnerability.csv",
+    "district_vulnerability": "data/processed/district_vulnerability.parquet"
+  },
+  "baseline_window": [
+    1991,
+    2020
+  ],
+  "national_baseline_rain_z_mean": -2.2204460492503132e-17,
+  "models": {
+    "econometric": {
+      "maize": {
+        "r_squared": 0.9346286431849871,
+        "adj_r_squared": 0.9257946760478232,
+        "f_pvalue": 3.353580739408104e-14,
+        "tech_trend_coef": 29.5218340352999,
+        "tech_trend_pval": 3.74237155983647e-18
+      },
+      "wheat": {
+        "r_squared": 0.9549063723014998,
+        "adj_r_squared": 0.9486433684544858,
+        "f_pvalue": 4.790482782951204e-23,
+        "tech_trend_coef": 44.674749426500696,
+        "tech_trend_pval": 7.585912778381522e-98
+      }
+    },
+    "ml_holdout_rmse": {
+      "maize": {
+        "OLS_Trend_Only": 452.95547756568055,
+        "Ridge": 379.8048662054766,
+        "RandomForest": 393.55470388550077,
+        "XGBoost": 403.4284756517248
+      },
+      "wheat": {
+        "OLS_Trend_Only": 326.3651543464286,
+        "Ridge": 268.08560419703366,
+        "RandomForest": 289.9658794218933,
+        "XGBoost": 297.3205534337155
+      }
+    },
+    "top_shap_features": {
+      "maize": [
+        "rain_mm_z",
+        "tmean_c_z"
+      ],
+      "wheat": [
+        "tmean_c_z",
+        "heat_days_z"
+      ]
+    },
+    "figures": [
+      "data/figures/econometric_detrending_maize_wheat.png",
+      "data/figures/ml_model_comparison.png",
+      "data/figures/shap_feature_importance.png"
+    ]
+  },
+  "analysis": {
+    "yield_growth": {
+      "maize": {
+        "year_start": 1981,
+        "yield_start_kg_ha": 1580.5,
+        "year_end": 2023,
+        "yield_end_kg_ha": 3165.6,
+        "growth_pct": 100.3
+      },
+      "wheat": {
+        "year_start": 1982,
+        "yield_start_kg_ha": 1315.2,
+        "year_end": 2023,
+        "yield_end_kg_ha": 3007.4,
+        "growth_pct": 128.7
+      }
+    },
+    "climate_and_yield_extremes": {
+      "maize": {
+        "driest_year": 1997,
+        "driest_dry_days_z": 1.9,
+        "wettest_year": 2021,
+        "wettest_rain_mm_z": 2.08,
+        "worst_anomaly_year": 1999,
+        "worst_anomaly_kg_ha": -245.7,
+        "best_anomaly_year": 2022,
+        "best_anomaly_kg_ha": 549.6
+      },
+      "wheat": {
+        "driest_year": 2001,
+        "driest_dry_days_z": 1.26,
+        "wettest_year": 2020,
+        "wettest_rain_mm_z": 3.39,
+        "worst_anomaly_year": 2009,
+        "worst_anomaly_kg_ha": -296.1,
+        "best_anomaly_year": 2020,
+        "best_anomaly_kg_ha": 367.3
+      }
+    },
+    "significant_agrozone_trends_p05": [
+      {
+        "crop": "maize",
+        "agro_zone": "Terai",
+        "variable": "tmean_c",
+        "slope_per_decade": -0.2351,
+        "p_value": 0.008088
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Terai",
+        "variable": "tmax_c",
+        "slope_per_decade": -0.4591,
+        "p_value": 0.000748
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Terai",
+        "variable": "rain_mm",
+        "slope_per_decade": 131.6128,
+        "p_value": 1e-05
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Terai",
+        "variable": "dry_days",
+        "slope_per_decade": -5.2149,
+        "p_value": 5e-06
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Terai",
+        "variable": "heat_days",
+        "slope_per_decade": -5.4293,
+        "p_value": 0.001118
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Hill",
+        "variable": "tmean_c",
+        "slope_per_decade": -0.1369,
+        "p_value": 0.030057
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Hill",
+        "variable": "tmax_c",
+        "slope_per_decade": -0.3692,
+        "p_value": 0.000446
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Hill",
+        "variable": "rain_mm",
+        "slope_per_decade": 161.6771,
+        "p_value": 0.0
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Hill",
+        "variable": "dry_days",
+        "slope_per_decade": -7.2845,
+        "p_value": 0.0
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Hill",
+        "variable": "heat_days",
+        "slope_per_decade": -0.8212,
+        "p_value": 0.001531
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Mountain",
+        "variable": "tmax_c",
+        "slope_per_decade": -0.2661,
+        "p_value": 0.001476
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Mountain",
+        "variable": "rain_mm",
+        "slope_per_decade": 119.4644,
+        "p_value": 0.0
+      },
+      {
+        "crop": "maize",
+        "agro_zone": "Mountain",
+        "variable": "dry_days",
+        "slope_per_decade": -8.8534,
+        "p_value": 0.0
+      },
+      {
+        "crop": "wheat",
+        "agro_zone": "Terai",
+        "variable": "tmax_c",
+        "slope_per_decade": -0.3576,
+        "p_value": 0.005549
+      },
+      {
+        "crop": "wheat",
+        "agro_zone": "Mountain",
+        "variable": "rain_mm",
+        "slope_per_decade": 15.5666,
+        "p_value": 0.023935
+      },
+      {
+        "crop": "wheat",
+        "agro_zone": "Mountain",
+        "variable": "dry_days",
+        "slope_per_decade": -1.6344,
+        "p_value": 0.029523
+      }
+    ],
+    "top_vulnerable_districts": {
+      "maize": [
+        {
+          "district": "Darchula",
+          "agro_zone": "Mountain",
+          "vulnerability_index": 0.706,
+          "mean_heat_days": 0.0,
+          "drought_seasons": 5
+        },
+        {
+          "district": "Humla",
+          "agro_zone": "Mountain",
+          "vulnerability_index": 0.687,
+          "mean_heat_days": 0.0,
+          "drought_seasons": 4
+        },
+        {
+          "district": "Jumla",
+          "agro_zone": "Mountain",
+          "vulnerability_index": 0.687,
+          "mean_heat_days": 0.0,
+          "drought_seasons": 4
+        },
+        {
+          "district": "Baitadi",
+          "agro_zone": "Hill",
+          "vulnerability_index": 0.624,
+          "mean_heat_days": 0.14,
+          "drought_seasons": 4
+        },
+        {
+          "district": "Dadeldhura",
+          "agro_zone": "Hill",
+          "vulnerability_index": 0.624,
+          "mean_heat_days": 0.14,
+          "drought_seasons": 4
+        }
+      ],
+      "wheat": [
+        {
+          "district": "Siraha",
+          "agro_zone": "Terai",
+          "vulnerability_index": 0.956,
+          "mean_heat_days": 44.071,
+          "drought_seasons": 1
+        },
+        {
+          "district": "Bara",
+          "agro_zone": "Terai",
+          "vulnerability_index": 0.887,
+          "mean_heat_days": 39.5,
+          "drought_seasons": 1
+        },
+        {
+          "district": "Parsa",
+          "agro_zone": "Terai",
+          "vulnerability_index": 0.887,
+          "mean_heat_days": 39.5,
+          "drought_seasons": 1
+        },
+        {
+          "district": "Rautahat",
+          "agro_zone": "Terai",
+          "vulnerability_index": 0.887,
+          "mean_heat_days": 39.5,
+          "drought_seasons": 1
+        },
+        {
+          "district": "Dhanusha",
+          "agro_zone": "Terai",
+          "vulnerability_index": 0.85,
+          "mean_heat_days": 32.524,
+          "drought_seasons": 1
+        }
+      ]
+    },
+    "figures": [
+      "data/figures/national_climate_anomalies.png",
+      "data/figures/agrozone_heat_days.png",
+      "data/figures/nepal_districts_new_map.png"
+    ]
+  }
+}

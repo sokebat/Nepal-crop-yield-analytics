@@ -1,0 +1,16 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+duckdb>=1.1
+pyarrow>=14
+matplotlib>=3.7
+pytest>=8
+jupyter>=1.0
+ipykernel>=6.29
+statsmodels>=0.14
+scikit-learn>=1.4
+xgboost>=2.0
+shap>=0.44
+geopandas>=1.0
+streamlit>=1.30
+plotly>=5.18

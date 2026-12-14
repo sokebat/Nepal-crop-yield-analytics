@@ -1,0 +1,78 @@
+district_id,district,province,agro_zone,latitude,longitude
+NPL-001,Achham,Sudur Paschim,Hill,29.1,81.22
+NPL-002,Arghakhanchi,Lumbini,Hill,27.93,83.15
+NPL-003,Baglung,Gandaki,Hill,28.27,83.6
+NPL-004,Baitadi,Sudur Paschim,Hill,29.53,80.42
+NPL-005,Bajhang,Sudur Paschim,Mountain,29.57,81.22
+NPL-006,Bajura,Sudur Paschim,Mountain,29.42,81.47
+NPL-007,Banke,Lumbini,Terai,28.05,81.62
+NPL-008,Bara,Madhesh,Terai,27.03,84.98
+NPL-009,Bardiya,Lumbini,Terai,28.22,81.42
+NPL-010,Bhaktapur,Bagmati,Hill,27.67,85.43
+NPL-011,Bhojpur,Koshi,Hill,27.17,87.05
+NPL-012,Chitwan,Bagmati,Terai,27.53,84.35
+NPL-013,Dadeldhura,Sudur Paschim,Hill,29.3,80.57
+NPL-014,Dailekh,Karnali,Hill,28.85,81.72
+NPL-015,Dang,Lumbini,Terai,27.99,82.3
+NPL-016,Darchula,Sudur Paschim,Mountain,29.85,80.56
+NPL-017,Dhading,Bagmati,Hill,27.87,84.91
+NPL-018,Dhankuta,Koshi,Hill,27.09,87.35
+NPL-019,Dhanusha,Madhesh,Terai,26.82,85.93
+NPL-020,Dolakha,Bagmati,Hill,27.67,86.07
+NPL-021,Dolpa,Karnali,Mountain,29.1,82.97
+NPL-022,Doti,Sudur Paschim,Hill,29.27,80.94
+NPL-023,Gorkha,Gandaki,Hill,28.0,84.63
+NPL-024,Gulmi,Lumbini,Hill,28.05,83.26
+NPL-025,Humla,Karnali,Mountain,29.57,81.92
+NPL-026,Ilam,Koshi,Hill,26.91,87.93
+NPL-027,Jajarkot,Karnali,Hill,28.7,82.19
+NPL-028,Jhapa,Koshi,Terai,26.54,87.87
+NPL-029,Jumla,Karnali,Mountain,29.27,82.17
+NPL-030,Kailali,Sudur Paschim,Terai,28.73,80.93
+NPL-031,Kalikot,Karnali,Hill,29.14,81.64
+NPL-032,Kanchanpur,Sudur Paschim,Terai,28.87,80.33
+NPL-033,Kapilvastu,Lumbini,Terai,27.57,83.05
+NPL-034,Kaski,Gandaki,Hill,28.22,83.99
+NPL-035,Kathmandu,Bagmati,Hill,27.71,85.32
+NPL-036,Kavrepalanchok,Bagmati,Hill,27.53,85.58
+NPL-037,Khotang,Koshi,Hill,27.02,86.79
+NPL-038,Lalitpur,Bagmati,Hill,27.67,85.32
+NPL-039,Lamjung,Gandaki,Hill,28.15,84.39
+NPL-040,Mahottari,Madhesh,Terai,26.93,85.72
+NPL-041,Makwanpur,Bagmati,Hill,27.43,85.01
+NPL-042,Manang,Gandaki,Mountain,28.67,84.02
+NPL-043,Morang,Koshi,Terai,26.67,87.28
+NPL-044,Mugu,Karnali,Mountain,29.57,82.48
+NPL-045,Mustang,Gandaki,Mountain,28.99,83.73
+NPL-046,Myagdi,Gandaki,Hill,28.31,83.58
+NPL-047,Nawalpur,Gandaki,Terai,27.7,84.13
+NPL-048,Nuwakot,Bagmati,Hill,27.92,85.16
+NPL-049,Okhaldhunga,Koshi,Hill,27.31,86.5
+NPL-050,Palpa,Lumbini,Hill,27.87,83.54
+NPL-051,Panchthar,Koshi,Hill,27.14,87.79
+NPL-052,Parbat,Gandaki,Hill,28.22,83.7
+NPL-053,Parsa,Madhesh,Terai,27.14,84.83
+NPL-054,Pyuthan,Lumbini,Hill,28.1,82.87
+NPL-055,Ramechhap,Bagmati,Hill,27.33,86.09
+NPL-056,Rasuwa,Bagmati,Mountain,28.1,85.37
+NPL-057,Rautahat,Madhesh,Terai,27.0,85.24
+NPL-058,Rolpa,Lumbini,Hill,28.27,82.65
+NPL-059,Rukum East,Lumbini,Hill,28.52,82.64
+NPL-060,Rukum West,Karnali,Hill,28.68,82.38
+NPL-061,Rupandehi,Lumbini,Terai,27.59,83.45
+NPL-062,Salyan,Karnali,Hill,28.39,82.17
+NPL-063,Sankhuwasabha,Koshi,Mountain,27.58,87.37
+NPL-064,Saptari,Madhesh,Terai,26.64,86.71
+NPL-065,Sarlahi,Madhesh,Terai,27.03,85.58
+NPL-066,Sindhuli,Bagmati,Hill,27.25,85.97
+NPL-067,Sindhupalchok,Bagmati,Hill,27.95,85.68
+NPL-068,Siraha,Madhesh,Terai,26.65,86.21
+NPL-069,Solukhumbu,Koshi,Mountain,27.7,86.66
+NPL-070,Sunsari,Koshi,Terai,26.69,87.17
+NPL-071,Surkhet,Karnali,Hill,28.6,81.62
+NPL-072,Syangja,Gandaki,Hill,27.95,83.88
+NPL-073,Tanahu,Gandaki,Hill,27.85,84.25
+NPL-074,Taplejung,Koshi,Mountain,27.35,87.67
+NPL-075,Terhathum,Koshi,Hill,27.12,87.54
+NPL-076,Udayapur,Koshi,Hill,26.93,86.52
+NPL-077,Nawalparasi West,Lumbini,Terai,27.54,83.89
